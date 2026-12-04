@@ -1,0 +1,24 @@
+[package]
+name = "hxmail-sync"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "hxmail-sync"
+path = "src/main.rs"
+
+[dependencies]
+hxmail-core = { path = "../hxmail-core" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+ureq.workspace = true
+security-framework.workspace = true
+core-foundation.workspace = true
+core-foundation-sys.workspace = true
+security-framework-sys.workspace = true
+sha2.workspace = true
+hex.workspace = true
+libc.workspace = true

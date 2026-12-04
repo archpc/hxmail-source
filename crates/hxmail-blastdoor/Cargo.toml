@@ -1,0 +1,13 @@
+[package]
+name = "hxmail-blastdoor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "hxmail-blastdoor"
+path = "src/main.rs"
+
+[dependencies]
+hxmail-core = { path = "../hxmail-core" }
+libc.workspace = true

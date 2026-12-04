@@ -1,0 +1,26 @@
+[package]
+name = "hxmail"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "hxmail"
+path = "src/main.rs"
+
+[dependencies]
+hxmail-core = { path = "../hxmail-core" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+unicode-width.workspace = true
+unicode-segmentation.workspace = true
+sha2.workspace = true
+hex.workspace = true
+libc.workspace = true
+
+[dev-dependencies]
+vtparse.workspace = true
